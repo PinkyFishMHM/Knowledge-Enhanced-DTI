@@ -1,0 +1,4 @@
+Dataset,Baseline_AUPR,Disease_Aware_AUPR,Improvement_%
+BindingDB,0.795,0.89,9.5
+DAVIS,0.762,0.858,9.6
+BIOSNAP,0.734,0.846,11.2

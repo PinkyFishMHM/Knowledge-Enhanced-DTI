@@ -1,0 +1,4 @@
+Dataset,Baseline_AUC_ROC,Disease_Aware_AUC_ROC,Improvement_%
+BindingDB,0.862,0.934,7.2
+DAVIS,0.834,0.912,7.8
+BIOSNAP,0.807,0.898,9.1

@@ -1,0 +1,9 @@
+Drug Class,Baseline Accuracy,Disease-Aware Accuracy,Improvement,Representative Drugs
+Statins,87.3,94.2,6.9,"Atorvastatin, Simvastatin"
+ACE Inhibitors,84.6,91.7,7.1,"Lisinopril, Enalapril"
+Beta-Blockers,82.1,89.3,7.2,"Metoprolol, Propranolol"
+Calcium Channel Blockers,80.4,87.8,7.4,"Amlodipine, Nifedipine"
+Anticoagulants,78.9,86.4,7.5,"Warfarin, Rivaroxaban"
+Diuretics,81.2,88.1,6.9,"Hydrochlorothiazide, Furosemide"
+ARBs,83.7,90.5,6.8,"Losartan, Valsartan"
+Antiarrhythmics,76.3,84.7,8.4,"Amiodarone, Flecainide"
